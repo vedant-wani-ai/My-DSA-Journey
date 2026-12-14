@@ -1,0 +1,7 @@
+# Compiled C++ executables
+complexity
+recursion
+*.out
+
+# macOS
+.DS_Store
